@@ -38,3 +38,4 @@ result-*
 docs/*audit*.md
 
 /playground/
+/aglsp-native

@@ -5,4 +5,5 @@ version = "0.3.1"
 entry = "src/main.ag"
 
 [dependencies.agc]
-manifest = "../../libs/agc"
+# The stage1 frontend library, from the pinned Silver submodule.
+manifest = "../../silver/libs/agc"
